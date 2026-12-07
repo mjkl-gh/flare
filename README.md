@@ -1,55 +1,33 @@
-# Signal Android
+# Flare
 
-Signal is a simple, powerful, and secure messenger that uses your phone's data connection (WiFi/4G/5G) to communicate securely.
+Flare is an unofficial fork of the Signal Android client with one additional feature: **photos you receive are automatically exported to unencrypted storage on the device** (e.g. your regular gallery folder), while everything else stays exactly as it is in Signal.
 
-Millions of people use Signal every day for free and instantaneous communication anywhere in the world. Send and receive high-fidelity messages, participate in HD voice/video calls, and explore a growing set of new features that help you stay connected. 
+This fork tries to follow [upstream Signal Android](https://github.com/signalapp/Signal-Android) as closely as possible. The only intentional change is the automatic photo export; everything else is kept identical so that syncing with upstream stays trivial and the security-relevant code is untouched.
 
-Signal’s advanced privacy-preserving technology is always enabled, so you can focus on sharing the moments that matter with the people who matter to you.
+## Why?
 
-Currently available on the [Play Store](https://play.google.com/store/apps/details?id=org.thoughtcrime.securesms) and [signal.org](https://signal.org/android/apk/).
+Signal encrypts its media at rest, and saving a photo to your gallery is a manual action. Flare keeps the encryption and messaging behavior intact, but also writes a copy of incoming photos to ordinary device storage so they show up in your gallery automatically.
 
-<a href='https://play.google.com/store/apps/details?id=org.thoughtcrime.securesms&pcampaignid=MKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png' height='80px'/></a>
+Note: "unencrypted" here means the exported copies live outside Signal's encrypted app storage. Android's own device-level file encryption still applies. Be aware that exported photos may also be picked up by your gallery app's cloud backup and will survive message deletion or disappearing-message timers.
 
-Also available on [iOS](https://github.com/signalapp/signal-ios) and [Desktop](https://github.com/signalapp/signal-desktop).
+## Non-affiliation / trademark notice
 
-## Contributing Bug Reports
-We use GitHub for bug tracking. Please search the existing issues for your bug and create a new one if the issue is not yet tracked!
+Flare is **not** an official Signal app and is not affiliated with, endorsed by, or maintained by Signal Messenger, LLC or the Signal Foundation. "Signal" is a trademark of Signal Messenger, LLC and is referenced here only to describe the upstream project this fork is based on. Flare does not use the Signal name or logo in its branding; the app is named Flare.
 
-https://github.com/signalapp/Signal-Android/issues
+This software is a modified version of Signal Android and is provided under the same license (GNU AGPL-3.0-only). Source code, copyright notices, and legal notices of the upstream project are retained as required by the license.
 
-## Joining the Beta
-Want to live life on the bleeding edge and help out with testing?
+## Upstream contributions
 
-You can subscribe to Signal Android Beta releases here:
-https://play.google.com/apps/testing/org.thoughtcrime.securesms
+Bug reports and contributions for the underlying Signal codebase belong upstream:
 
-If you're interested in a life of peace and tranquility, stick with the standard releases.
+- Upstream repository: https://github.com/signalapp/Signal-Android
+- Upstream contributing guide: https://github.com/signalapp/Signal-Android/blob/main/CONTRIBUTING.md
 
-## Contributing Translations
-Interested in helping translate Signal? Contribute here:
+Issues specific to Flare (the auto-export feature or this fork's build) can be filed in this repository.
 
-https://community.signalusers.org/c/translation-feedback/
+## Building
 
-## Contributing Code
-
-If you're new to the Signal codebase, we recommend going through our issues and picking out a simple bug to fix in order to get yourself familiar. Also please have a look at the [CONTRIBUTING.md](https://github.com/signalapp/Signal-Android/blob/main/CONTRIBUTING.md), that might answer some of your questions.
-
-For larger changes and feature ideas, we ask that you propose it on the [unofficial Community Forum](https://community.signalusers.org) for a high-level discussion with the wider community before implementation.
-
-## Contributing Ideas
-Have something you want to say about Signal projects or want to be part of the conversation? Get involved in the [community forum](https://community.signalusers.org).
-
-Help
-====
-## Support
-For troubleshooting and questions, please visit our support center!
-
-https://support.signal.org/
-
-## Documentation
-Looking for documentation? Check out the wiki!
-
-https://github.com/signalapp/Signal-Android/wiki
+Follow the upstream build instructions in the Signal Android repository. This fork has no additional build requirements.
 
 # Legal things
 ## Cryptography Notice

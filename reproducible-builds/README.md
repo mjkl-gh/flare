@@ -1,6 +1,8 @@
 # Reproducible Builds
 
-Signal has supported reproducible builds since Signal Android version 3.15.0, which was first released in March 2016. This process lets you verify that the version of the app that was downloaded from the Play Store matches the source code in our public repository.
+This guide is inherited from upstream Signal Android and is kept unchanged so this fork can track upstream closely. Flare is not published on the Play Store; the instructions below that reference the Play Store or "our" repository refer to the official Signal app by Signal Messenger, LLC, not to Flare.
+
+Upstream Signal has supported reproducible builds since Signal Android version 3.15.0, which was first released in March 2016. The process lets you verify that a distributed build matches the source code in the public repository.
 
 This is achieved by replicating the build environment as a Docker image. You'll need to build the Docker image, run an instance of that container, compile Signal inside the container, and finally compare the compiled app bundle to the APKs that are installed on your device.
 

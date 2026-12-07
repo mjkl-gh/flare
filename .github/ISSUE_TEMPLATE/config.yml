@@ -1,20 +1,11 @@
 blank_issues_enabled: false
 contact_links:
+  - name: 🐛 Signal Android upstream issues
+    url: https://github.com/signalapp/Signal-Android/issues
+    about: Bugs in the underlying Signal code belong upstream, not here. Flare is an unofficial fork.
   - name: 📃 Support Center
     url: https://support.signal.org/
-    about: Find answers to many common questions.
-  - name: ✨ Feature request
-    url: https://community.signalusers.org/c/feature-requests/
-    about: Missing something in Signal? Let us know.
-  - name: 💬 Community support
-    url: https://community.signalusers.org/c/support/
-    about: Feel free to ask anything.
+    about: Find answers to many common questions about Signal.
   - name: 📖 Developer documentation
     url: https://signal.org/docs/
     about: Official Signal developer documentation.
-  - name: 📚 Translation feedback.
-    url: https://community.signalusers.org/c/translation-feedback/
-    about: Share feedback on translations.
-  - name: ❓ Other issue?
-    url: https://community.signalusers.org/
-    about: Search on the community forums.

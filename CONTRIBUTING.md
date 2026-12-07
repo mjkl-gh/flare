@@ -1,6 +1,10 @@
-# Contributing to Signal Android
+# Contributing to Flare
 
-Thank you for supporting Signal and looking for ways to help. Please note that some conventions here might be a bit different than what you are used to, even if you have contributed to other open source projects before. Reading this document will help you save time and work effectively with the developers and other contributors.
+Flare is an unofficial fork of Signal Android. Contributions to the underlying Signal codebase belong upstream at https://github.com/signalapp/Signal-Android — file them there, not here.
+
+Use this repository only for issues specific to Flare itself (the automatic photo export feature and this fork's build). Flare is not affiliated with Signal Messenger, LLC; see the [README](README.md) for details.
+
+The original upstream contributing guide follows below for reference. Please note that some conventions here might be a bit different than what you are used to, even if you have contributed to other open source projects before.
 
 
 ## Development Ideology
